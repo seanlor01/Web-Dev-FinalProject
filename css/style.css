@@ -212,6 +212,23 @@ legend {
   color: var(--color-primary);
 }
 
+fieldset div {
+  margin-bottom: 0.5rem;
+}
+
+fieldset input[type="radio"],
+fieldset input[type="checkbox"] {
+  width: auto;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}
+
+fieldset label {
+  display: inline;
+  font-weight: normal;
+  margin-bottom: 0;
+}
+
 button {
   background: var(--color-primary);
   color: var(--color-text-light);
