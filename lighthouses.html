@@ -10,7 +10,11 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+  <!-- ===== SKIP NAVIGATION ===== -->
   <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== HEADER ===== -->
   <header>
     <p>Wisconsin Lighthouses Trail</p>
     <nav>
@@ -23,45 +27,76 @@
       </ul>
     </nav>
   </header>
+  
   <main id="main" class="container">
-    <h1>Wisconsin Lighthouses</h1>
-    <table>
-      <caption>Selected Lighthouses on the Trail</caption>
-      <thead>
-        <tr>
-          <th>Name</th>
-          <th>Location</th>
-          <th>Year Built</th>
-          <th>Status</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td>Eagle Bluff</td><td>Door County</td><td>1868</td><td>Open</td></tr>
-        <tr><td>Cana Island</td><td>Baileys Harbor</td><td>1869</td><td>Open</td></tr>
-        <tr><td>Rawley Point</td><td>Two Rivers</td><td>1894</td><td>Open</td></tr>
-        <tr><td>Michigan Island</td><td>Apostle Islands</td><td>1857</td><td>Seasonal</td></tr>
-      </tbody>
-    </table>
-    <h2>What to Bring</h2>
-    <ul>
-      <li>Comfortable walking shoes
-        <ul>
-          <li>Trails can be uneven</li>
-          <li>Some sites have stairs</li>
-        </ul>
-      </li>
-      <li>Camera</li>
-      <li>Layers for lake winds</li>
-    </ul>
-    <h2>Suggested Order</h2>
-    <ol>
-      <li>Start in Door County</li>
-      <li>Continue south along Lake Michigan</li>
-      <li>Optional northern extension to the Apostle Islands</li>
-    </ol>
+
+    <!-- ===== INTRO ===== -->
+    <section id="intro">
+      <h1>Lighthouses</h1>
+      <p>Several historic lighthouses make up the trail, located along Lake Michigan and Lake Superior. Most sites are open seasonally and offer grounds access; some include tower tours.</p>
+      <img src="images/eagle-bluff.jpg" alt="Eagle Bluff Lighthouse in Door County overlooking Lake Michigan" width="500">
+    </section>
+
+    <!-- ===== LIGHTHOUSE INFO TABLE ===== -->
+    <section id="stops-table">
+      <h2>Full Stop List</h2>
+      <table>
+        <caption>Selected Lighthouses on the Trail</caption>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Location</th>
+            <th>Year Built</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Eagle Bluff</td>
+            <td>Door County</td>
+            <td>1868</td>
+            <td>Open</td>
+          </tr>
+          <tr>
+            <td>Cana Island</td>
+            <td>Baileys Harbor</td>
+            <td>1869</td>
+            <td>Open</td>
+          </tr>
+          <tr>
+            <td>Rawley Point</td>
+            <td>Two Rivers</td>
+            <td>1894</td>
+            <td>Open</td>
+          </tr>
+          <tr>
+            <td>Michigan Island</td>
+            <td>Apostle Islands</td>
+            <td>1857</td>
+            <td>Seasonal</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>  
+    
+    <!-- ===== HOW TO VISIT SECTION ===== -->
+    <section id="how-to-visit">
+      <h2>How to Visit a Lighthouse</h2>
+      <p>Most lighthouses don’t require a reservation for grounds access, but tower tours often need to be booked ahead. Here’s the general process at each site.</p>
+      <ol>
+        <li>Check the lighthouse’s listed hours before you go — many are seasonal or have limited weekday hours</li>
+        <li>Call ahead if you want a guided tower tour, especially on weekends</li>
+        <li>Wear comfortable shoes — some sites have uneven paths or stairs</li>
+        <li>Bring layers, since lake winds can make it cooler than inland areas</li>
+      </ol>
+    </section>
+    
   </main>
+
+  <!-- ===== FOOTER ===== -->
   <footer>
     <p>&copy; 2026 Wisconsin Lighthouses Trail. For educational use. Questions? Contact us at info@example.com.</p>
   </footer>
+  
 </body>
 </html>
