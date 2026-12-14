@@ -1,1 +1,61 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan Your Visit | Wisconsin Lighthouses Trail</title>
+</head>
+<body>
+  <a href="#main">Skip to main content</a>
+  <header>
+    <p>Wisconsin Lighthouses Trail</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="lighthouses.html">Lighthouses</a></li>
+        <li><a href="plan-your-visit.html" aria-current="page">Plan Your Visit</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <h1>Plan Your Visit</h1>
+    <form action="#" method="post">
+      <div>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required placeholder="Jane Doe">
+      </div>
+      <div>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required placeholder="jane@example.com">
+      </div>
+      <div>
+        <label for="date">Preferred Date</label>
+        <input type="date" id="date" name="date" required>
+      </div>
+      <div>
+        <label for="party">Party Size</label>
+        <input type="number" id="party" name="party" min="1" max="20" value="2">
+      </div>
+      <fieldset>
+        <legend>Which region interests you most?</legend>
+        <input type="radio" id="door" name="region" value="door" required>
+        <label for="door">Door County</label><br>
+        <input type="radio" id="superior" name="region" value="superior">
+        <label for="superior">Lake Superior / Apostle Islands</label><br>
+        <input type="radio" id="both" name="region" value="both">
+        <label for="both">Both</label>
+      </fieldset>
+      <div>
+        <label for="notes">Notes</label>
+        <textarea id="notes" name="notes" rows="4" placeholder="Accessibility needs or specific lighthouses?"></textarea>
+      </div>
+      <button type="submit">Request Itinerary</button>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2026 Wisconsin Lighthouses Trail.</p>
+  </footer>
+</body>
+</html>
