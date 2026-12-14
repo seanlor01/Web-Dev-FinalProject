@@ -65,12 +65,18 @@
         <!-- fieldset + legend groups related radio buttons under one accessible name -->
         <fieldset>
           <legend>Which region interests you most?</legend>
-          <input type="radio" id="door" name="region" value="door" required>
-          <label for="door">Door County</label><br>
-          <input type="radio" id="superior" name="region" value="superior">
-          <label for="superior">Lake Superior / Apostle Islands</label><br>
-          <input type="radio" id="both" name="region" value="both">
-          <label for="both">Both</label>
+          <div>
+            <input type="radio" id="door" name="region" value="door" required>
+            <label for="door">Door County</label><br>
+          </div>
+          <div>
+            <input type="radio" id="superior" name="region" value="superior">
+            <label for="superior">Lake Superior / Apostle Islands</label><br>
+          </div> 
+          <div>
+            <input type="radio" id="both" name="region" value="both">
+            <label for="both">Both</label>
+          </div>
         </fieldset>
       
         <!-- optgroup organizes the region list into labeled categories -->
@@ -92,12 +98,18 @@
         <!-- Same fieldset + legend pattern used again for a checkbox group -->
         <fieldset>
           <legend>What Are You Most Interested In?</legend>
-          <input type="checkbox" id="interest-towers" name="interests" value="towers">
-          <label for="interest-towers">Tower Tours</label><br>
-          <input type="checkbox" id="interest-grounds" name="interests" value="grounds">
-          <label for="interest-grounds">Grounds and Shoreline Walks</label><br>
-          <input type="checkbox" id="interest-history" name="interests" value="history">
-          <label for="interest-history">Maritime History Exhibits</label>
+          <div>
+            <input type="checkbox" id="interest-towers" name="interests" value="towers">
+            <label for="interest-towers">Tower Tours</label><br>
+          </div>
+          <div>  
+            <input type="checkbox" id="interest-grounds" name="interests" value="grounds">
+            <label for="interest-grounds">Grounds and Shoreline Walks</label><br>
+          </div>
+          <div>  
+            <input type="checkbox" id="interest-history" name="interests" value="history">
+            <label for="interest-history">Maritime History Exhibits</label>
+          </div>
         </fieldset>
 
         <div>
