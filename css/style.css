@@ -1,1 +1,30 @@
+/* ====== BASE & CUSTOM PROPERTIES ====== */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --color-primary: #0A3D62;          /* main blue for header and headings */
+  --color-primary-dark: #062A45;     /* dark blue for footer and hover */
+  --color-accent: #F0A500;           /* gold highlight for current page and focus */
+  --color-bg: #F7F9FC;               /* page background */
+  --color-bg-alt: #E8EEF4;           /* light background for forms and tables */
+  --color-text: #1A1A1A;             /* normal text color */
+  --color-text-light: #FFFFFF;       /* text on dark backgrounds */
+  --font-main: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-heading: "Libre Baskerville", Georgia, serif;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --max-width: 960px;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-main);
+  font-size: 1rem;
+  line-height: 1.6;
+}
 
