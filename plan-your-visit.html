@@ -1,16 +1,20 @@
-<!DOCTYPE html>
+    <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Plan Your Visit | Wisconsin Lighthouses Trail</title>
+  <title>Plan Your Visit - Wisconsin Lighthouses Trail</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+  <!-- ===== SKIP NAVIGATION ===== -->
   <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== HEADER ===== -->
   <header>
     <p>Wisconsin Lighthouses Trail</p>
     <nav>
@@ -23,41 +27,90 @@
       </ul>
     </nav>
   </header>
+  
   <main id="main" class="container">
-    <h1>Plan Your Visit</h1>
-    <form action="#" method="post">
-      <div>
-        <label for="name">Full Name</label>
-        <input type="text" id="name" name="name" required placeholder="Jane Doe">
-      </div>
-      <div>
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" required placeholder="jane@example.com">
-      </div>
-      <div>
-        <label for="date">Preferred Date</label>
-        <input type="date" id="date" name="date" required>
-      </div>
-      <div>
-        <label for="party">Party Size</label>
-        <input type="number" id="party" name="party" min="1" max="20" value="2">
-      </div>
-      <fieldset>
-        <legend>Which region interests you most?</legend>
-        <input type="radio" id="door" name="region" value="door" required>
-        <label for="door">Door County</label><br>
-        <input type="radio" id="superior" name="region" value="superior">
-        <label for="superior">Lake Superior / Apostle Islands</label><br>
-        <input type="radio" id="both" name="region" value="both">
-        <label for="both">Both</label>
-      </fieldset>
-      <div>
-        <label for="notes">Notes</label>
-        <textarea id="notes" name="notes" rows="4" placeholder="Accessibility needs or specific lighthouses?"></textarea>
-      </div>
-      <button type="submit">Request Itinerary</button>
-    </form>
+    <!-- ===== INTRO ===== -->
+    <section id="intro">
+      <h1>Plan Your Visit</h1>
+      <p>Tell us a bit about your trip and we'll send back a suggested route based on the lighthouses, distance, and time you have available.</p>
+    <img src="images/eagle-bluff.jpg" alt="Eagle Bluff Lighthouse in Door County overlooking Lake Michigan" width="440">
+    </section>
+
+    <!-- ===== PLANNING FORM ===== -->
+    <section id="plan-form">
+      <h1>Plan Your Trip</h1>
+    
+      <form action="#" method="post">
+      
+        <div>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required placeholder="Jane Doe">
+        </div>
+      
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="jane@example.com">
+        </div>
+      
+        <div>
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+      
+        <div>
+          <label for="party">Party Size</label>
+          <input type="number" id="party" name="party" min="1" max="20" value="2">
+        </div>
+  
+        <!-- fieldset + legend groups related radio buttons under one accessible name -->
+        <fieldset>
+          <legend>Which region interests you most?</legend>
+          <input type="radio" id="door" name="region" value="door" required>
+          <label for="door">Door County</label><br>
+          <input type="radio" id="superior" name="region" value="superior">
+          <label for="superior">Lake Superior / Apostle Islands</label><br>
+          <input type="radio" id="both" name="region" value="both">
+          <label for="both">Both</label>
+        </fieldset>
+      
+        <!-- optgroup organizes the region list into labeled categories -->
+        <div>
+          <label for="region">Starting Region</label><br>
+          <select id="region" name="region">
+            <optgroup label="Lake Michigan">
+              <option value="door-county">Door County</option>
+              <option value="two-rivers">Two Rivers Area</option>
+              <option value="milwaukee">Milwaukee Area</option>
+            </optgroup>
+            <optgroup label="Lake Superior">
+              <option value="apostle-islands">Apostle Islands</option>
+              <option value="bayfield">Bayfield Area</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <!-- Same fieldset + legend pattern used again for a checkbox group -->
+        <fieldset>
+          <legend>What Are You Most Interested In?</legend>
+          <input type="checkbox" id="interest-towers" name="interests" value="towers">
+          <label for="interest-towers">Tower Tours</label><br>
+          <input type="checkbox" id="interest-grounds" name="interests" value="grounds">
+          <label for="interest-grounds">Grounds and Shoreline Walks</label><br>
+          <input type="checkbox" id="interest-history" name="interests" value="history">
+          <label for="interest-history">Maritime History Exhibits</label>
+        </fieldset>
+
+        <div>
+          <label for="notes">Anything Else We Should Know?</label><br>
+          <textarea id="notes" name="notes" rows="4" placeholder="Accessibility needs, specific lighthouses, or travel preferences."></textarea>
+        </div>
+
+        <button type="submit">Request My Itinerary</button>
+     </form>
+    </section>  
   </main>
+
+  <!-- ===== FOOTER ===== -->
   <footer>
     <p>&copy; 2026 Wisconsin Lighthouses Trail. For educational use. Questions? Contact us at info@example.com.</p>
   </footer>
