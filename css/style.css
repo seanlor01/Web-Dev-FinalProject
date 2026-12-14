@@ -28,3 +28,50 @@ body {
   line-height: 1.6;
 }
 
+/* ====== TYPOGRAPHY ====== */
+h1 {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  margin-top: 0;
+}
+
+h2 {
+  font-family: var(--font-heading);
+  font-size: 1.875rem;
+  color: var(--color-primary);
+}
+
+h3 {
+  font-family: var(--font-heading);
+  font-size: 1.375rem;
+  color: var(--color-primary-dark);
+}
+
+small {
+  font-size: 0.875rem;
+}
+
+p {
+  margin-bottom: var(--spacing-md);
+}
+
+/* ====== SKIP LINK ====== */
+/* Hidden until on focus */
+.skip-link {
+  position: absolute;
+  top: -3rem;
+  left: var(--spacing-md);
+  background: var(--color-primary);
+  color: var(--color-text-light);
+  padding: var(--spacing-sm) var(--spacing-md);
+  z-index: 100;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: var(--spacing-sm);
+}
+
+
+
